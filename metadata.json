@@ -1,0 +1,5 @@
+{
+  "name": "Civil Work Tender Management",
+  "description": "A comprehensive platform for managing civil work tenders, featuring separate portals for admins to post tenders and contractors to submit bids, enhanced with AI-powered assistance and search.",
+  "requestFramePermissions": []
+}
